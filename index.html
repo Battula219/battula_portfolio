@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Battula Prasanna Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+  <span>⚡ Prasanna</span>
+  <div>
+    <a href="#hero">Home</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <button id="themeBtn">🌙</button>
+  </div>
+</nav>
+
+<header id="hero">
+  <img id="profilePhoto" src="assets/profile.jpg">
+  <input type="file" id="photoInput" hidden>
+  <h1 id="typed"></h1>
+  <p>Student | Data Science | AI Enthusiast | Web Developer</p>
+  <div class="hero-btns">
+    <button onclick="scrollTo('projects')">View Projects</button>
+    <button onclick="resumeInput.click()">Upload Resume</button>
+    <button onclick="downloadResume()">Download Resume</button>
+  </div>
+  <input type="file" id="resumeInput" hidden>
+</header>
+
+<section id="education" class="reveal">
+<h2>Education</h2>
+<div id="eduList" class="grid"></div>
+<input id="degree" placeholder="Degree">
+<input id="college" placeholder="College">
+<input id="year" placeholder="Year">
+<button onclick="addEducation()">Add</button>
+<button onclick="updateEducation()">Update</button>
+</section>
+
+<section id="skills" class="reveal">
+<h2>Skills</h2>
+<div id="skillsList" class="grid"></div>
+<input id="newSkill" placeholder="Skill">
+<input id="skillLevel" placeholder="Level %">
+<button onclick="addSkill()">Add</button>
+<button onclick="updateSkill()">Update</button>
+</section>
+
+<section id="projects" class="reveal">
+<h2>Projects</h2>
+<div id="projectList" class="grid"></div>
+<input id="newProject" placeholder="Title">
+<input id="projectLink" placeholder="GitHub Link">
+<button onclick="addProject()">Add</button>
+<button onclick="updateProject()">Update</button>
+</section>
+
+<section id="experience" class="reveal">
+<h2>Experience</h2>
+<div id="expList" class="grid"></div>
+<input id="expRole" placeholder="Role">
+<input id="expOrg" placeholder="Organization">
+<input id="expYear" placeholder="Year">
+<button onclick="addExp()">Add</button>
+<button onclick="updateExp()">Update</button>
+</section>
+
+<section id="contact" class="reveal">
+<h2>Contact</h2>
+<input placeholder="Name">
+<input placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button>Send</button>
+<div class="socials">
+  <a href="#">🐙 GitHub</a>
+  <a href="#">💼 LinkedIn</a>
+  <a href="#">📧 Email</a>
+  <a href="#">🌐 Portfolio</a>
+</div>
+</section>
+
+<footer>⚡ Built by Battula Prasanna Anjaneyulu</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
